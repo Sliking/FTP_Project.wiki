@@ -5,3 +5,5 @@ The main goal of this project is to create a FTP client and server that communic
 * On the server side things will be guided through a command prompt if needed.
 
 Members: [Miguel Pinto](https://github.com/Sliking)
+
+On going tasks: [Tasks](https://github.com/Sliking/FTP_Project/wiki/Tasks-to-do-%5BON-UPDATE%5D)
